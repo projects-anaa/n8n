@@ -1,0 +1,19 @@
+# Archivos de variables de entorno y credenciales (¡MUY IMPORTANTE!)
+.env
+.env.*
+*.env
+credentials.json
+secrets/
+
+# Datos y base de datos local de n8n (si ejecutas n8n localmente o en Docker)
+.n8n/
+n8n_data/
+*.sqlite
+
+# Dependencias e instalación de Node.js (si utilizas módulos de n8n o scripts personalizados)
+node_modules/
+npm-debug.log*
+
+# Archivos del sistema operativo
+.DS_Store
+Thumbs.db
